@@ -1,0 +1,27 @@
+2026-06-19 21:29:13,499 - DailyPlanner - INFO - Agent Active: Classifier
+2026-06-19 21:29:13,501 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-06-19 21:29:15,441 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-06-19 21:29:15,446 - DailyPlanner - INFO - Agent Classifier finished.
+2026-06-19 21:29:16,486 - DailyPlanner - INFO - Agent Active: Prioritizer
+2026-06-19 21:29:16,487 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-06-19 21:29:19,594 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-06-19 21:29:19,597 - DailyPlanner - INFO - Agent Prioritizer finished.
+2026-06-19 21:29:20,633 - DailyPlanner - INFO - Tool Triggered: Code Execution
+2026-06-19 21:29:20,634 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-06-19 21:29:26,401 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-06-19 21:29:26,403 - DailyPlanner - INFO - Generated python logic:
+tasks = [{"task": "Finish project report", "priority": "High"}]
+
+schedule = {'Morning': [], 'Afternoon': [], 'Evening': []}
+
+for task in tasks:
+    if task['priority'] == 'High':
+        schedule['Morning'].append(task)
+    elif task['priority'] == 'Medium':
+        schedule['Afternoon'].append(task)
+    elif task['priority'] == 'Low':
+        schedule['Evening'].append(task)
+2026-06-19 21:29:27,565 - DailyPlanner - INFO - Agent Active: Writer
+2026-06-19 21:29:27,566 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-06-19 21:29:35,595 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-06-19 21:29:35,597 - DailyPlanner - INFO - Agent Writer finished.

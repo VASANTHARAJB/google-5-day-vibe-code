@@ -1,0 +1,53 @@
+{
+  "step": 5,
+  "user_input": "I need to finish the marketing proposal for the new product launch today, take the dog for a walk, pay the electricity bill, and spend an hour studying for the PMP exam this evening.",
+  "tasks_raw": [
+    {
+      "task": "finish the marketing proposal for the new product launch",
+      "category": "work"
+    },
+    {
+      "task": "take the dog for a walk",
+      "category": "personal"
+    },
+    {
+      "task": "pay the electricity bill",
+      "category": "personal"
+    },
+    {
+      "task": "spend an hour studying for the PMP exam",
+      "category": "study"
+    }
+  ],
+  "tasks_prioritized": [
+    {
+      "task": "finish the marketing proposal for the new product launch",
+      "priority": "High"
+    },
+    {
+      "task": "pay the electricity bill",
+      "priority": "High"
+    },
+    {
+      "task": "spend an hour studying for the PMP exam",
+      "priority": "Medium"
+    },
+    {
+      "task": "take the dog for a walk",
+      "priority": "Low"
+    }
+  ],
+  "schedule_calculated": {
+    "Morning": [
+      "finish the marketing proposal for the new product launch",
+      "pay the electricity bill"
+    ],
+    "Afternoon": [
+      "spend an hour studying for the PMP exam"
+    ],
+    "Evening": [
+      "take the dog for a walk"
+    ]
+  },
+  "final_output": "# \ud83d\uddd3\ufe0f Daily Schedule\n\n### \ud83c\udf05 Morning\n- \u270d\ufe0f Finish the marketing proposal for the new product launch\n- \ud83d\udca1 Pay the electricity bill\n\n### \u2600\ufe0f Afternoon\n- \ud83d\udcda Spend an hour studying for the PMP exam\n\n### \ud83c\udf19 Evening\n- \ud83d\udc15 Take the dog for a walk\n\n---\n\n> \"The future depends on what you do today.\" - Mahatma Gandhi \ud83c\udf1f"
+}
